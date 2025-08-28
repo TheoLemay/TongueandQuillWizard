@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Official Memorandum Maker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background-color: #f4f4f4;
+    }
+    h1 {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    button {
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Official Memorandum Maker</h1>
+
+  <!-- Header Section -->
+  <label for="unit">Unit</label>
+  <input type="text" id="unit" placeholder="Type your Unit Here" />
+
+  <label for="date">Date</label>
+  <input type="date" id="date" value="2025-08-27" />
+
+  <!-- Receiver & Sender -->
+  <label for="receiver">Receiver</label>
+  <input type="text" id="receiver" placeholder="Insert Receiver of Memorandum Here" />
+
+  <label for="sender">Sender</label>
+  <input type="text" id="sender" placeholder="Insert Sender Information Here" />
+
+  <!-- Subject -->
+  <label for="subject">Subject</label>
+  <input type="text" id="subject" placeholder="Insert Subject Here" />
+
+  <!-- Paragraphs -->
+  <label for="para1">Paragraph #1</label>
+  <textarea id="para1" rows="4" placeholder="Insert Paragraph 1"></textarea>
+
+  <label for="para2">Paragraph #2</label>
+  <textarea id="para2" rows="4" placeholder="Insert Paragraph 2"></textarea>
+
+  <!-- Signature Block -->
+  <label for="signer">Signer's Name</label>
+  <input type="text" id="signer" placeholder="FIRST MI. LAST" />
+
+  <label for="position">Signer's Position</label>
+  <input type="text" id="position" placeholder="Enter Signer's Position Here" />
+
+  <label for="rank">Rank</label>
+  <select id="rank">
+    <option value="">Choose Your Rank</option>
+    <option value="Airman">Airman</option>
+    <option value="Sergeant">Sergeant</option>
+    <option value="Lieutenant">Lieutenant</option>
+    <!-- Add more ranks as needed -->
+  </select>
+
+  <!-- Buttons -->
+  <button onclick="submitForm()">Submit</button>
+  <button onclick="clearForm()">Clear Form</button>
+
+  <script>
+    function submitForm() {
+      alert("Form submitted! You can add logic to generate a PDF or preview.");
+    }
+
+    function clearForm() {
+      document.querySelectorAll('input, textarea, select').forEach(el => el.value = '');
+    }
+  </script>
+</body>
+</html>
